@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Frontend Test</title>
+</head>
+<body>
+    <h1>Testing Frontend</h1>
+    <script>
+        // Test if the frontend loads correctly
+        fetch('http://localhost:5173')
+            .then(response => response.text())
+            .then(html => {
+                console.log('Frontend loaded successfully');
+                
+                // Try to open the frontend in a new window for manual testing
+                const newWindow = window.open('http://localhost:5173', '_blank');
+                if (newWindow) {
+                    console.log('Frontend opened in new tab');
+                } else {
+                    console.log('Please manually visit http://localhost:5173');
+                }
+            })
+            .catch(error => {
+                console.error('Frontend not accessible:', error);
+            });
+    </script>
+</body>
+</html>
