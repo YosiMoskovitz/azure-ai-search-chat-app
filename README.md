@@ -2,6 +2,22 @@
 
 A complete chat application that integrates with Azure AI Search to provide intelligent responses based on your knowledge base. The application uses OpenAI for natural language processing and Cosmos DB for conversation persistence.
 
+## 🤖 Built with Warp AI
+
+This project was developed entirely using **Warp Terminal's AI Agent Mode**. From initial project setup to Azure service integrations, bug fixes, and deployment - every line of code, configuration, and documentation was created through AI-powered development in the terminal.
+
+**What Warp AI Agent Mode helped accomplish:**
+- 🏗️ **Full-stack architecture design** - Backend API with Express.js and React frontend
+- ⚙️ **Azure services integration** - AI Search, OpenAI, and Cosmos DB connectivity
+- 🐛 **Debugging and troubleshooting** - TypeScript compilation errors, API issues, and service connectivity
+- 📁 **Project structure and organization** - Clean, maintainable codebase with proper separation of concerns
+- 🔧 **Development tooling setup** - Vite configuration, ESLint, TypeScript, and build processes
+- 📚 **Comprehensive documentation** - API documentation, setup guides, and troubleshooting
+- 🧪 **Testing utilities** - Backend service tests, frontend integration tests, and automation scripts
+- 🚀 **Version control and deployment** - Git setup, GitHub integration, and deployment preparation
+
+Experience the future of AI-assisted development with [Warp Terminal](https://www.warp.dev/).
+
 ## 🚀 Features
 
 - **Hybrid Search**: Combines vector search and semantic search using Azure AI Search
